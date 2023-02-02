@@ -2,5 +2,5 @@
 
 ## Available pages:
 * Commands: [click here](https://github.com/Michielo1/GuiBuilder/wiki/Commands)
-* Permissions:
-* Configuration:
+* Permissions: [click here](https://github.com/Michielo1/GuiBuilder/wiki/Permissions)
+* Configuration: [coming soon]
