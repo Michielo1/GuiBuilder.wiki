@@ -1,6 +1,6 @@
 # Welcome to the GuiBuilder wiki!
 
 ## Available pages:
-* Commands:
+* Commands: [click here](https://github.com/Michielo1/GuiBuilder/wiki/Commands)
 * Permissions:
 * Configuration:
