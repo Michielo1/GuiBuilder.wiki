@@ -4,7 +4,7 @@ Here you can find all the commands you can use with GuiBuilder.
 
 ## Utility
 
-/guibuilder open <name of gui to open>
+`/guibuilder open <name of gui to open>`
 * Opens a GUI to the player.
 * This is a player-only command.
 
