@@ -1,5 +1,7 @@
 # GuiBuilder Commands
 
+Here you can find all the commands you can use with GuiBuilder.
+
 ## Utility
 
 /guibuilder open <name of gui to open>
