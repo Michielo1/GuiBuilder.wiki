@@ -55,6 +55,8 @@ Great! We have added all the item information. Now it's just the function left! 
 
 If we want to add a function to our item, we first have to start by adding a `function:` field in our configuration after the item information like `name` or `item`. After that we can add another indent and start adding information about our function.
 
+It's important to note that when a function is applied to an item in the GUI, the player can't remove the item except for the clickable function. Every item must hold one function.
+
 ###### Placeholder
 
 The easiest function is the placeholder function, this just makes sure the player can't take out the item, or use it in any way.
